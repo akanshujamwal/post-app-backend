@@ -17,13 +17,13 @@ app.post('/addPost', async (req, res) => {
     })
 })
 
-// get notes list
+// get posts list
 app.get('/getPosts', async (req, res) => {
 
-    const notes = await postModel.find() // find always sends array  and findone it give me one object 
+    const posts = await postModel.find() // find always sends array  and findone it give me one object 
     res.status(200).json({
         message: "Post feched sucessfully",
-        notes: notes
+        posts: posts
 
     })
 })

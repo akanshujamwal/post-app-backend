@@ -170,7 +170,7 @@ Returns all posts stored in the database.
 ```json
 {
   "message": "Post feched sucessfully",
-  "notes": [
+  "posts": [
     {
       "_id": "664f2a...",
       "image": "https://example.com/photo.jpg",

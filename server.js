@@ -4,5 +4,5 @@ const connectDB = require('./src/db/db')
 connectDB()
 
 app.listen(3005, ()=>{
-    console.log("Server is running on port 30005")
+    console.log("Server is running on port 3005")
 })
